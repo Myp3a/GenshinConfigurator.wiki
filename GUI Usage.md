@@ -11,12 +11,12 @@
  You can enter any resoluton that you wish. It seems like the game have no restrictions for it.  
  After you got desired settings, press "Apply" button.
  <figure>
-  <img src="Images\Custom_Graphics.png">
+  <img src="https://github.com/Myp3a/GenshinConfigurator/blob/master/wiki_img/Custom_Graphics.png">
   <figcaption>Custom preset</figcaption>
  </figure>
 
  <figure>
-  <img src="Images\Preset_Graphics.png">
+  <img src="https://github.com/Myp3a/GenshinConfigurator/blob/master/wiki_img/Preset_Graphics.png">
   <figcaption>Predefined preset</figcaption>
  </figure>
 
@@ -28,7 +28,7 @@
   Press "Apply" after you have made all edits.  
   > Not all keys could be mapped, some limitations exist  
   <figure>
-   <img src="Images\Keyboard_Edit.png">
+   <img src="https://github.com/Myp3a/GenshinConfigurator/blob/master/wiki_img/Keyboard_Edit.png">
    <figcaption>Keyboard bind change</figcaption>
   </figure>
 
@@ -37,7 +37,7 @@
   Press "Apply" after you have made all edits.  
   > Currently, there is no way to use keyboard simultaneously with gamepad
   <figure>
-   <img src="Images\Gamepad_Edit.png">
+   <img src="https://github.com/Myp3a/GenshinConfigurator/blob/master/wiki_img/Gamepad_Edit.png">
    <figcaption>Gamepad bind change</figcaption>
   </figure>
 
@@ -46,7 +46,7 @@
  
  First, enable the "Dev mode". It allows you to create and delete keybinds.
  <figure>
-  <img src="Images\Dev_Mode.png">
+  <img src="https://github.com/Myp3a/GenshinConfigurator/blob/master/wiki_img/Dev_Mode.png">
   <figcaption>Dev mode toggle</figcaption>
  </figure>
 
@@ -68,7 +68,7 @@
  > Log file is stored at **AppData\LocalLow\miHoYo\Genshin Impact\output_log.txt**. It's probably safe to assume that it's always there.
 
  <figure>
-  <img src="Images\Log.png">
+  <img src="https://github.com/Myp3a/GenshinConfigurator/blob/master/wiki_img/Log.png">
   <figcaption>Log file reader</figcaption>
  </figure>
 
@@ -79,6 +79,6 @@
  After you have made all edits, press "Save". It would save config back to registry.  
  At any moment, you can stop editing the config. It wouldn't be saved until you press the button, so it's safe until saving.
  <figure>
-  <img src="Images\Raw_Config.png">
+  <img src="https://github.com/Myp3a/GenshinConfigurator/blob/master/wiki_img/Raw_Config.png">
   <figcaption>Raw config editor</figcaption>
  </figure>
