@@ -51,7 +51,7 @@ Passing parameters to the executable will launch CLI.
  You can customize the output with `-o` flag.  
  Possible values are: `human` (default), `json` and `raw`.  
  JSON string is the same one as in Genshin's config.  
- Raw string could be used in combination with `-s` option to go back to same set of settings.  
+ Raw string [could be used](#Set-some-settings) in combination with `-s` option to go back to same set of settings.  
 
  Example JSON output:
  ```Json
