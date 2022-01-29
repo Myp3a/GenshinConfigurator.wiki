@@ -59,7 +59,7 @@ Controller is defined like this:
     </axisMaps>
 </JoystickMap>
 ```
-`JoystickMap` is used for gamepads, `KeyboardMap` - for keyboard, and probably `MouseMap` for mouse. `KeyboardMap` has no axis maps.  
+`JoystickMap` is used for gamepads, `KeyboardMap` - for keyboard, and `MouseMap` for mouse. `KeyboardMap` has no axis maps.  
 
 Elements breakdown:
 Name | Value | Description
@@ -76,11 +76,148 @@ axisMaps | List of ActionElementMap | Axis mappings, absent on keyboard
 ## Controller IDs
 Every controller has it's own ID for the game to discriminate it from the others.
 ### Currently known IDs
-Name | UUID | Map Name
------|------|---------
-XInput Gamepad | d74a350e-fe8b-4e9e-bbcd-efff16d34115 | JoystickMap
-Keyboard | 00000000-0000-0000-0000-000000000000 | KeyboardMap
-Mouse | 00000000-0000-0000-0000-000000000000? | MouseMap?
+Name | UUID | Controller Number| Map Name 
+-----|------|------------------|----------
+XInput Gamepad | d74a350e-fe8b-4e9e-bbcd-efff16d34115 | 2000xxx | JoystickMap
+Keyboard | 00000000-0000-0000-0000-000000000000 | 0 | KeyboardMap
+Mouse | 00000000-0000-0000-0000-000000000000 | 1000xxx | MouseMap
+
+## Wait, you said "mouse"?
+Yes, mouse can be remapped too! However, base actions probably can't be changed, so there always would be `Attack` and `Sprint`. But you can change buttons for them and map mouse custom buttons to actions.  
+Currently, if you want to use mouse remapping, you must add mouse config to raw config. You should add `OverrideControllerMap__00000000-0000-0000-0000-000000000000__1000000` to `_overrideControllerMapKeyList` and config from below to `_overrideControllerMapValueList`.  
+After that, you can configure mouse bindings from the GUI.
+<details>
+<summary>Example mouse config</summary>
+
+```XML
+<?xml version="1.0" encoding="utf-16"?>
+<MouseMap dataVersion="2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://guavaman.com/rewired http://guavaman.com/schemas/rewired/1.1/MouseMap.xsd"
+    xmlns="http://guavaman.com/rewired"> <sourceMapId>0</sourceMapId>
+    <categoryId>0</categoryId>
+    <layoutId>0</layoutId>
+    <name></name>
+    <hardwareGuid>00000000-0000-0000-0000-000000000000</hardwareGuid>
+    <enabled>true</enabled>
+    <buttonMaps>
+        <ActionElementMap>
+            <actionCategoryId>0</actionCategoryId>
+            <actionId>16</actionId>
+            <elementType>1</elementType>
+            <elementIdentifierId>3</elementIdentifierId>
+            <axisRange>0</axisRange>
+            <invert>false</invert>
+            <axisContribution>0</axisContribution>
+            <keyboardKeyCode>0</keyboardKeyCode>
+            <modifierKey1>0</modifierKey1>
+            <modifierKey2>0</modifierKey2>
+            <modifierKey3>0</modifierKey3>
+            <enabled>true</enabled>
+        </ActionElementMap>
+        <ActionElementMap>
+            <actionCategoryId>0</actionCategoryId>
+            <actionId>57</actionId>
+            <elementType>1</elementType>
+            <elementIdentifierId>5</elementIdentifierId>
+            <axisRange>1</axisRange>
+            <invert>false</invert>
+            <axisContribution>0</axisContribution>
+            <keyboardKeyCode>0</keyboardKeyCode>
+            <modifierKey1>0</modifierKey1>
+            <modifierKey2>0</modifierKey2>
+            <modifierKey3>0</modifierKey3>
+            <enabled>true</enabled>
+        </ActionElementMap>
+        <ActionElementMap>
+            <actionCategoryId>0</actionCategoryId>
+            <actionId>138</actionId>
+            <elementType>1</elementType>
+            <elementIdentifierId>4</elementIdentifierId>
+            <axisRange>0</axisRange>
+            <invert>false</invert>
+            <axisContribution>0</axisContribution>
+            <keyboardKeyCode>0</keyboardKeyCode>
+            <modifierKey1>0</modifierKey1>
+            <modifierKey2>0</modifierKey2>
+            <modifierKey3>0</modifierKey3>
+            <enabled>true</enabled>
+        </ActionElementMap>
+        <ActionElementMap>
+            <actionCategoryId>0</actionCategoryId>
+            <actionId>139</actionId>
+            <elementType>1</elementType>
+            <elementIdentifierId>3</elementIdentifierId>
+            <axisRange>0</axisRange>
+            <invert>false</invert>
+            <axisContribution>0</axisContribution>
+            <keyboardKeyCode>0</keyboardKeyCode>
+            <modifierKey1>0</modifierKey1>
+            <modifierKey2>0</modifierKey2>
+            <modifierKey3>0</modifierKey3>
+            <enabled>true</enabled>
+        </ActionElementMap>
+        <ActionElementMap>
+            <actionCategoryId>0</actionCategoryId>
+            <actionId>21</actionId>
+            <elementType>1</elementType>
+            <elementIdentifierId>4</elementIdentifierId>
+            <axisRange>0</axisRange>
+            <invert>false</invert>
+            <axisContribution>0</axisContribution>
+            <keyboardKeyCode>0</keyboardKeyCode>
+            <modifierKey1>0</modifierKey1>
+            <modifierKey2>0</modifierKey2>
+            <modifierKey3>0</modifierKey3>
+            <enabled>true</enabled>
+        </ActionElementMap>
+    </buttonMaps>
+    <axisMaps>
+        <ActionElementMap>
+            <actionCategoryId>0</actionCategoryId>
+            <actionId>30</actionId>
+            <elementType>0</elementType>
+            <elementIdentifierId>0</elementIdentifierId>
+            <axisRange>0</axisRange>
+            <invert>false</invert>
+            <axisContribution>0</axisContribution>
+            <keyboardKeyCode>0</keyboardKeyCode>
+            <modifierKey1>0</modifierKey1>
+            <modifierKey2>0</modifierKey2>
+            <modifierKey3>0</modifierKey3>
+            <enabled>true</enabled>
+        </ActionElementMap>
+        <ActionElementMap>
+            <actionCategoryId>0</actionCategoryId>
+            <actionId>31</actionId>
+            <elementType>0</elementType>
+            <elementIdentifierId>1</elementIdentifierId>
+            <axisRange>0</axisRange>
+            <invert>false</invert>
+            <axisContribution>0</axisContribution>
+            <keyboardKeyCode>0</keyboardKeyCode>
+            <modifierKey1>0</modifierKey1>
+            <modifierKey2>0</modifierKey2>
+            <modifierKey3>0</modifierKey3>
+            <enabled>true</enabled>
+        </ActionElementMap>
+        <ActionElementMap>
+            <actionCategoryId>0</actionCategoryId>
+            <actionId>54</actionId>
+            <elementType>0</elementType>
+            <elementIdentifierId>2</elementIdentifierId>
+            <axisRange>0</axisRange>
+            <invert>false</invert>
+            <axisContribution>0</axisContribution>
+            <keyboardKeyCode>0</keyboardKeyCode>
+            <modifierKey1>0</modifierKey1>
+            <modifierKey2>0</modifierKey2>
+            <modifierKey3>0</modifierKey3>
+            <enabled>true</enabled>
+        </ActionElementMap>
+    </axisMaps>
+</MouseMap>
+```
+</details>
 
 ## Element Identifiers IDs
 This is the IDs of controller's buttons. Fresh ones can be found [here](https://guavaman.com/projects/rewired/docs/HowTos.html#display-glyph-for-action). There are CSV files which has relationships between element identifier IDs and physical keys.
