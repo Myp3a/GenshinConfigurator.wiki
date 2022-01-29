@@ -286,7 +286,280 @@ modifierKey3 | 0-3 | Same, third modifier (Something like Ctrl+Alt+Shift+Z is po
 enabled | true | Control enabled
 
 ## Action IDs
-In-game actions and their IDs.
+In-game actions and their IDs.  
+<details>
+<summary>Genshin Impact 2.4 disassembled actions</summary>
+
+```C#
+public static class Action // TypeDefIndex: 30656
+{
+	// Fields
+	[ActionIdFieldInfo] // 0x0000000180187CE0-0x0000000180187D20
+	public const int MOVE_HORIZONTAL = 0; // Metadata: 0x00AF2434
+	[ActionIdFieldInfo] // 0x000000018018F480-0x000000018018F4C0
+	public const int MOVE_VERTICAL = 1; // Metadata: 0x00AF2438
+	[ActionIdFieldInfo] // 0x0000000180195B00-0x0000000180195B40
+	public const int PICK_TALK = 22; // Metadata: 0x00AF243C
+	[ActionIdFieldInfo] // 0x000000018019CAA0-0x000000018019CAE0
+	public const int OPEN_PAIMON = 5; // Metadata: 0x00AF2440
+	[ActionIdFieldInfo] // 0x00000001801A3500-0x00000001801A3540
+	public const int VIEW_HORIZONTAL = 30; // Metadata: 0x00AF2444
+	[ActionIdFieldInfo] // 0x00000001801A9DA0-0x00000001801A9DE0
+	public const int VIEW_VERTICAL = 31; // Metadata: 0x00AF2448
+	[ActionIdFieldInfo] // 0x00000001801B05D0-0x00000001801B0610
+	public const int LEFT_SHOULDER = 34; // Metadata: 0x00AF244C
+	[ActionIdFieldInfo] // 0x00000001801B70A0-0x00000001801B70E0
+	public const int RIGHT_SHOULDER = 35; // Metadata: 0x00AF2450
+	[ActionIdFieldInfo] // 0x00000001801BD590-0x00000001801BD5D0
+	public const int MENU_BACK = 42; // Metadata: 0x00AF2454
+	[ActionIdFieldInfo] // 0x00000001801C39E0-0x00000001801C3A20
+	public const int MENU_CONFIRM = 40; // Metadata: 0x00AF2458
+	[ActionIdFieldInfo] // 0x00000001801CA1F0-0x00000001801CA230
+	public const int MENU_LEFT = 41; // Metadata: 0x00AF245C
+	[ActionIdFieldInfo] // 0x00000001801D0F00-0x00000001801D0F40
+	public const int MENU_UP = 63; // Metadata: 0x00AF2460
+	[ActionIdFieldInfo] // 0x00000001801D7720-0x00000001801D7760
+	public const int LEFT_TRIGGER = 51; // Metadata: 0x00AF2464
+	[ActionIdFieldInfo] // 0x00000001801DE0E0-0x00000001801DE120
+	public const int RIGHT_TRIGGER = 52; // Metadata: 0x00AF2468
+	[ActionIdFieldInfo] // 0x00000001801E4CD0-0x00000001801E4D10
+	public const int SLIP = 53; // Metadata: 0x00AF246C
+	[ActionIdFieldInfo] // 0x00000001801EB920-0x00000001801EB960
+	public const int ZOOM_CAMERA = 54; // Metadata: 0x00AF2470
+	[ActionIdFieldInfo] // 0x00000001801F21C0-0x00000001801F2200
+	public const int SLOW_MOVE = 55; // Metadata: 0x00AF2474
+	[ActionIdFieldInfo] // 0x00000001801F8800-0x00000001801F8840
+	public const int CHANGE_WITH_SKILL = 56; // Metadata: 0x00AF2478
+	[ActionIdFieldInfo] // 0x00000001801FF110-0x00000001801FF150
+	public const int RESET_CAMERA = 57; // Metadata: 0x00AF247C
+	[ActionIdFieldInfo] // 0x0000000180206230-0x0000000180206270
+	public const int DEBUG_MENU = 58; // Metadata: 0x00AF2480
+	[ActionIdFieldInfo] // 0x000000018020CE90-0x000000018020CED0
+	public const int QUEST_TRANSPORT = 18; // Metadata: 0x00AF2484
+	[ActionIdFieldInfo] // 0x00000001802133F0-0x0000000180213430
+	public const int MENU_RIGHT = 71; // Metadata: 0x00AF2488
+	[ActionIdFieldInfo] // 0x0000000180219CA0-0x0000000180219CE0
+	public const int MENU_DOWN = 72; // Metadata: 0x00AF248C
+	[ActionIdFieldInfo] // 0x0000000180220550-0x0000000180220590
+	public const int CHALLENGE_INTERRUPT = 84; // Metadata: 0x00AF2490
+	[ActionIdFieldInfo] // 0x0000000180226F70-0x0000000180226FB0
+	public const int CHALLENGE_INTERRUPT_JOYSTICK = 85; // Metadata: 0x00AF2494
+	[ActionIdFieldInfo] // 0x000000018022D870-0x000000018022D8B0
+	public const int MENUNEXT = 123; // Metadata: 0x00AF2498
+	[ActionIdFieldInfo] // 0x0000000180234080-0x00000001802340C0
+	public const int OPENTEAMPAGE = 131; // Metadata: 0x00AF249C
+	[ActionIdFieldInfo] // 0x000000018023ACB0-0x000000018023ACF0
+	public const int OPENFRIENDPAGE = 132; // Metadata: 0x00AF24A0
+	[ActionIdFieldInfo] // 0x0000000180241370-0x00000001802413B0
+	public const int MOUSELEFTBUTTON = 138; // Metadata: 0x00AF24A4
+	[ActionIdFieldInfo] // 0x0000000180247FA0-0x0000000180247FE0
+	public const int MOUSERIGHTBUTTON = 139; // Metadata: 0x00AF24A8
+	[ActionIdFieldInfo] // 0x000000018024E450-0x000000018024E490
+	public const int HOMEWORLD_CREATECUSTOMSUITE_JOYSTICK = 141; // Metadata: 0x00AF24AC
+	[ActionIdFieldInfo] // 0x0000000180255010-0x0000000180255050
+	public const int SKILL1 = 16; // Metadata: 0x00AF24B0
+	[ActionIdFieldInfo] // 0x000000018025B6A0-0x000000018025B6E0
+	public const int SKILL2 = 17; // Metadata: 0x00AF24B4
+	[ActionIdFieldInfo] // 0x0000000180261FA0-0x0000000180261FE0
+	public const int SPRINT_OR_SKILL3 = 21; // Metadata: 0x00AF24B8
+	[ActionIdFieldInfo] // 0x0000000180268900-0x0000000180268940
+	public const int JUMP_OR_SKILL4 = 15; // Metadata: 0x00AF24BC
+	[ActionIdFieldInfo] // 0x000000018026F2A0-0x000000018026F2E0
+	public const int SKILL5 = 20; // Metadata: 0x00AF24C0
+	[ActionIdFieldInfo] // 0x0000000180276470-0x00000001802764B0
+	public const int QUICKUSE = 87; // Metadata: 0x00AF24C4
+	[ActionIdFieldInfo] // 0x000000018027C870-0x000000018027C8B0
+	public const int ACTIVITYSKILL = 88; // Metadata: 0x00AF24C8
+	[ActionIdFieldInfo] // 0x0000000180282E50-0x0000000180282E90
+	public const int EXTRASELECTUP = 89; // Metadata: 0x00AF24CC
+	[ActionIdFieldInfo] // 0x0000000180289730-0x0000000180289770
+	public const int EXTRASELECTDOWN = 90; // Metadata: 0x00AF24D0
+	[ActionIdFieldInfo] // 0x000000018028FEC0-0x000000018028FF00
+	public const int EXTRASELECTLEFT = 91; // Metadata: 0x00AF24D4
+	[ActionIdFieldInfo] // 0x00000001802964A0-0x00000001802964E0
+	public const int EXTRASELECTRIGHT = 92; // Metadata: 0x00AF24D8
+	[ActionIdFieldInfo] // 0x000000018029CA80-0x000000018029CAC0
+	public const int TO_AVATAR1 = 7; // Metadata: 0x00AF24DC
+	[ActionIdFieldInfo] // 0x00000001802A4090-0x00000001802A40D0
+	public const int TO_AVATAR2 = 8; // Metadata: 0x00AF24E0
+	[ActionIdFieldInfo] // 0x00000001802AA800-0x00000001802AA840
+	public const int TO_AVATAR3 = 9; // Metadata: 0x00AF24E4
+	[ActionIdFieldInfo] // 0x00000001802B1070-0x00000001802B10B0
+	public const int OPEN_MAP = 2; // Metadata: 0x00AF24E8
+	[ActionIdFieldInfo] // 0x00000001802B7AC0-0x00000001802B7B00
+	public const int OPEN_CHARACTER = 3; // Metadata: 0x00AF24EC
+	[ActionIdFieldInfo] // 0x00000001802BEA40-0x00000001802BEA80
+	public const int OPEN_BAG = 4; // Metadata: 0x00AF24F0
+	[ActionIdFieldInfo] // 0x00000001802C52B0-0x00000001802C52F0
+	public const int TOGGLE_QUEST_BOOK = 6; // Metadata: 0x00AF24F4
+	[ActionIdFieldInfo] // 0x00000001802CBAF0-0x00000001802CBB30
+	public const int TOGGLE_ATTACK_MODE = 27; // Metadata: 0x00AF24F8
+	[ActionIdFieldInfo] // 0x00000001802D2370-0x00000001802D23B0
+	public const int HELP = 10; // Metadata: 0x00AF24FC
+	[ActionIdFieldInfo] // 0x00000001802D8A80-0x00000001802D8AC0
+	public const int MULTIPLAYER = 65; // Metadata: 0x00AF2500
+	[ActionIdFieldInfo] // 0x00000001802DF590-0x00000001802DF5D0
+	public const int TO_AVATAR4 = 66; // Metadata: 0x00AF2504
+	[ActionIdFieldInfo] // 0x00000001802E5DE0-0x00000001802E5E20
+	public const int OPEN_GACHA = 73; // Metadata: 0x00AF2508
+	[ActionIdFieldInfo] // 0x00000001802EC430-0x00000001802EC470
+	public const int OPEN_CHAT = 75; // Metadata: 0x00AF250C
+	[ActionIdFieldInfo] // 0x00000001802F2B60-0x00000001802F2BA0
+	public const int OPEN_NOTIFY = 76; // Metadata: 0x00AF2510
+	[ActionIdFieldInfo] // 0x00000001802F8EB0-0x00000001802F8EF0
+	public const int OPEN_DUNGEON_FACTOR = 77; // Metadata: 0x00AF2514
+	[ActionIdFieldInfo] // 0x00000001802FF690-0x00000001802FF6D0
+	public const int TO_AVATAR5 = 78; // Metadata: 0x00AF2518
+	[ActionIdFieldInfo] // 0x0000000180305C90-0x0000000180305CD0
+	public const int OPENHANDBOOK = 79; // Metadata: 0x00AF251C
+	[ActionIdFieldInfo] // 0x000000018030C370-0x000000018030C3B0
+	public const int TRACKQUEST = 80; // Metadata: 0x00AF2520
+	[ActionIdFieldInfo] // 0x0000000180312890-0x00000001803128D0
+	public const int OPENPUSHTIPS = 81; // Metadata: 0x00AF2524
+	[ActionIdFieldInfo] // 0x0000000180318F20-0x0000000180318F60
+	public const int OPENACTIVITYNORMAL = 82; // Metadata: 0x00AF2528
+	[ActionIdFieldInfo] // 0x000000018031FB00-0x000000018031FB40
+	public const int OPENBATTLEPASS = 83; // Metadata: 0x00AF252C
+	[ActionIdFieldInfo] // 0x0000000180326170-0x00000001803261B0
+	public const int HIDE = 86; // Metadata: 0x00AF2530
+	[ActionIdFieldInfo] // 0x000000018032C800-0x000000018032C840
+	public const int F1 = 124; // Metadata: 0x00AF2534
+	[ActionIdFieldInfo] // 0x0000000180333140-0x0000000180333180
+	public const int F2 = 125; // Metadata: 0x00AF2538
+	[ActionIdFieldInfo] // 0x00000001803396C0-0x0000000180339700
+	public const int F3 = 126; // Metadata: 0x00AF253C
+	[ActionIdFieldInfo] // 0x000000018033FC80-0x000000018033FCC0
+	public const int RETURN = 127; // Metadata: 0x00AF2540
+	[ActionIdFieldInfo] // 0x0000000180346820-0x0000000180346860
+	public const int OPENHOMEWORLDHANDBOOK = 129; // Metadata: 0x00AF2544
+	[ActionIdFieldInfo] // 0x000000018034CFA0-0x000000018034CFE0
+	public const int OPENHOMEWORLDEDITOR = 130; // Metadata: 0x00AF2548
+	[ActionIdFieldInfo] // 0x0000000180353830-0x0000000180353870
+	public const int OBJECTTURNUP = 133; // Metadata: 0x00AF254C
+	[ActionIdFieldInfo] // 0x0000000180359B90-0x0000000180359BD0
+	public const int OBJECTTURNDOWN = 134; // Metadata: 0x00AF2550
+	[ActionIdFieldInfo] // 0x0000000180360730-0x0000000180360770
+	public const int OBJECTTURNLEFT = 135; // Metadata: 0x00AF2554
+	[ActionIdFieldInfo] // 0x0000000180366F00-0x0000000180366F40
+	public const int OBJECTTURNRIGHT = 136; // Metadata: 0x00AF2558
+	[ActionIdFieldInfo] // 0x000000018036D330-0x000000018036D370
+	public const int ENTER_FOCUS_MODE = 28; // Metadata: 0x00AF255C
+	[ActionIdFieldInfo] // 0x0000000180374B70-0x0000000180374BB0
+	public const int CHANGE_AVATAR_TRIGGER = 33; // Metadata: 0x00AF2560
+	[ActionIdFieldInfo] // 0x000000018037B4E0-0x000000018037B520
+	public const int RIGHT_STICK_BUTTON = 19; // Metadata: 0x00AF2564
+	[ActionIdFieldInfo] // 0x0000000180381BB0-0x0000000180381BF0
+	public const int LEFT_STICK_BUTTON = 67; // Metadata: 0x00AF2568
+	[ActionIdFieldInfo] // 0x0000000180387110-0x0000000180387150
+	public const int MOVE = 29; // Metadata: 0x00AF256C
+	[ActionIdFieldInfo] // 0x000000018038F1B0-0x000000018038F1F0
+	public const int VIEW = 32; // Metadata: 0x00AF2570
+	[ActionIdFieldInfo] // 0x0000000180395C80-0x0000000180395CC0
+	public const int MOVE_FORWARD_SHOW = 23; // Metadata: 0x00AF2574
+	[ActionIdFieldInfo] // 0x000000018039C5D0-0x000000018039C610
+	public const int MOVE_LEFT_SHOW = 24; // Metadata: 0x00AF2578
+	[ActionIdFieldInfo] // 0x00000001803A2EE0-0x00000001803A2F20
+	public const int MOVE_RIGHT_SHOW = 25; // Metadata: 0x00AF257C
+	[ActionIdFieldInfo] // 0x00000001803A95F0-0x00000001803A9630
+	public const int MOVE_BACKWARD_SHOW = 26; // Metadata: 0x00AF2580
+	[ActionIdFieldInfo] // 0x00000001803AFB90-0x00000001803AFBD0
+	public const int LEFT_STICK_UP = 47; // Metadata: 0x00AF2584
+	[ActionIdFieldInfo] // 0x00000001803B74A0-0x00000001803B74E0
+	public const int LEFT_STICK_RIGHT = 48; // Metadata: 0x00AF2588
+	[ActionIdFieldInfo] // 0x00000001803E9DF0-0x00000001803E9E30
+	public const int LEFT_STICK_DOWN = 49; // Metadata: 0x00AF258C
+	[ActionIdFieldInfo] // 0x00000001803C35A0-0x00000001803C35E0
+	public const int LEFT_STICK_LEFT = 50; // Metadata: 0x00AF2590
+	[ActionIdFieldInfo] // 0x00000001803CA380-0x00000001803CA3C0
+	public const int DPAD_UP = 43; // Metadata: 0x00AF2594
+	[ActionIdFieldInfo] // 0x00000001803D0C40-0x00000001803D0C80
+	public const int DPAD_RIGHT = 44; // Metadata: 0x00AF2598
+	[ActionIdFieldInfo] // 0x00000001803D7100-0x00000001803D7140
+	public const int DPAD_DOWN = 45; // Metadata: 0x00AF259C
+	[ActionIdFieldInfo] // 0x00000001803DDB70-0x00000001803DDBB0
+	public const int DPAD_LEFT = 46; // Metadata: 0x00AF25A0
+	[ActionIdFieldInfo] // 0x00000001803E9DF0-0x00000001803E9E30
+	public const int RIGHT_STICK_UP = 59; // Metadata: 0x00AF25A4
+	[ActionIdFieldInfo] // 0x00000001803E9DF0-0x00000001803E9E30
+	public const int RIGHT_STICK_RIGHT = 60; // Metadata: 0x00AF25A8
+	[ActionIdFieldInfo] // 0x00000001803E9DF0-0x00000001803E9E30
+	public const int RIGHT_STICK_DOWN = 61; // Metadata: 0x00AF25AC
+	[ActionIdFieldInfo] // 0x00000001803E9DF0-0x00000001803E9E30
+	public const int RIGHT_STICK_LEFT = 62; // Metadata: 0x00AF25B0
+	[ActionIdFieldInfo] // 0x00000001803FA490-0x00000001803FA4D0
+	public const int RIGHT_STICK_VERTICAL = 64; // Metadata: 0x00AF25B4
+	[ActionIdFieldInfo] // 0x0000000180400E90-0x0000000180400ED0
+	public const int RIGHT_STICK_HORIZONTAL = 68; // Metadata: 0x00AF25B8
+	[ActionIdFieldInfo] // 0x0000000180407370-0x00000001804073B0
+	public const int LEFT_STICK_HORIZONTAL = 69; // Metadata: 0x00AF25BC
+	[ActionIdFieldInfo] // 0x000000018040DB70-0x000000018040DBB0
+	public const int LEFT_STICK_VERTICAL = 70; // Metadata: 0x00AF25C0
+	[ActionIdFieldInfo] // 0x0000000180414040-0x0000000180414080
+	public const int LEFT_STICK_MOVE = 128; // Metadata: 0x00AF25C4
+	[ActionIdFieldInfo] // 0x000000018041A750-0x000000018041A790
+	public const int RIGHT_STICK_MOVE = 137; // Metadata: 0x00AF25C8
+	[ActionIdFieldInfo] // 0x0000000180420F90-0x0000000180420FD0
+	public const int MUSICGAME_LEFT_UP = 94; // Metadata: 0x00AF25CC
+	[ActionIdFieldInfo] // 0x00000001804285E0-0x0000000180428620
+	public const int MUSICGAME_LEFT_RIGHT = 95; // Metadata: 0x00AF25D0
+	[ActionIdFieldInfo] // 0x000000018042EE90-0x000000018042EED0
+	public const int MUSICGAME_LEFT_DOWN = 96; // Metadata: 0x00AF25D4
+	[ActionIdFieldInfo] // 0x00000001804356B0-0x00000001804356F0
+	public const int MUSICGAME_LEFT_LEFT = 97; // Metadata: 0x00AF25D8
+	[ActionIdFieldInfo] // 0x000000018043BC20-0x000000018043BC60
+	public const int MUSICGAME_RIGHT_UP = 98; // Metadata: 0x00AF25DC
+	[ActionIdFieldInfo] // 0x00000001804428E0-0x0000000180442920
+	public const int MUSICGAME_RIGHT_RIGHT = 99; // Metadata: 0x00AF25E0
+	[ActionIdFieldInfo] // 0x0000000180449570-0x00000001804495B0
+	public const int MUSICGAME_RIGHT_DOWN = 100; // Metadata: 0x00AF25E4
+	[ActionIdFieldInfo] // 0x000000018044FD30-0x000000018044FD70
+	public const int MUSICGAME_RIGHT_LEFT = 101; // Metadata: 0x00AF25E8
+	[ActionIdFieldInfo] // 0x0000000180456850-0x0000000180456890
+	public const int MUSICGAMEFREE1 = 102; // Metadata: 0x00AF25EC
+	[ActionIdFieldInfo] // 0x000000018045CCE0-0x000000018045CD20
+	public const int MUSICGAMEFREE2 = 103; // Metadata: 0x00AF25F0
+	[ActionIdFieldInfo] // 0x0000000180002F30-0x0000000180002F70
+	public const int MUSICGAMEFREE3 = 104; // Metadata: 0x00AF25F4
+	[ActionIdFieldInfo] // 0x0000000180009340-0x0000000180009380
+	public const int MUSICGAMEFREE4 = 105; // Metadata: 0x00AF25F8
+	[ActionIdFieldInfo] // 0x000000018000FAF0-0x000000018000FB30
+	public const int MUSICGAMEFREE5 = 106; // Metadata: 0x00AF25FC
+	[ActionIdFieldInfo] // 0x0000000180015FB0-0x0000000180015FF0
+	public const int MUSICGAMEFREE6 = 107; // Metadata: 0x00AF2600
+	[ActionIdFieldInfo] // 0x000000018001C760-0x000000018001C7A0
+	public const int MUSICGAMEFREE7 = 108; // Metadata: 0x00AF2604
+	[ActionIdFieldInfo] // 0x00000001800235D0-0x0000000180023610
+	public const int MUSICGAMEFREE8 = 109; // Metadata: 0x00AF2608
+	[ActionIdFieldInfo] // 0x000000018002A2D0-0x000000018002A310
+	public const int MUSICGAMEFREE9 = 110; // Metadata: 0x00AF260C
+	[ActionIdFieldInfo] // 0x0000000180030B90-0x0000000180030BD0
+	public const int MUSICGAMEFREE10 = 111; // Metadata: 0x00AF2610
+	[ActionIdFieldInfo] // 0x0000000180037220-0x0000000180037260
+	public const int MUSICGAMEFREE11 = 112; // Metadata: 0x00AF2614
+	[ActionIdFieldInfo] // 0x000000018003D950-0x000000018003D990
+	public const int MUSICGAMEFREE12 = 113; // Metadata: 0x00AF2618
+	[ActionIdFieldInfo] // 0x0000000180044250-0x0000000180044290
+	public const int MUSICGAMEFREE13 = 114; // Metadata: 0x00AF261C
+	[ActionIdFieldInfo] // 0x000000018004AB30-0x000000018004AB70
+	public const int MUSICGAMEFREE14 = 115; // Metadata: 0x00AF2620
+	[ActionIdFieldInfo] // 0x00000001800516C0-0x0000000180051700
+	public const int MUSICGAMEFREE15 = 116; // Metadata: 0x00AF2624
+	[ActionIdFieldInfo] // 0x0000000180057DB0-0x0000000180057DF0
+	public const int MUSICGAMEFREE16 = 117; // Metadata: 0x00AF2628
+	[ActionIdFieldInfo] // 0x000000018005E7F0-0x000000018005E830
+	public const int MUSICGAMEFREE17 = 118; // Metadata: 0x00AF262C
+	[ActionIdFieldInfo] // 0x00000001800651A0-0x00000001800651E0
+	public const int MUSICGAMEFREE18 = 119; // Metadata: 0x00AF2630
+	[ActionIdFieldInfo] // 0x000000018006B910-0x000000018006B950
+	public const int MUSICGAMEFREE19 = 120; // Metadata: 0x00AF2634
+	[ActionIdFieldInfo] // 0x0000000180073060-0x00000001800730A0
+	public const int MUSICGAMEFREE20 = 121; // Metadata: 0x00AF2638
+	[ActionIdFieldInfo] // 0x0000000180079CE0-0x0000000180079D20
+	public const int MUSICGAMEFREE21 = 122; // Metadata: 0x00AF263C
+}
+```
+</details>
+
 Action | ID
 -------|----
 Side Movement | 0
