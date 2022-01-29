@@ -84,7 +84,9 @@ Mouse | 00000000-0000-0000-0000-000000000000 | 1000xxx | MouseMap
 
 ## Wait, you said "mouse"?
 Yes, mouse can be remapped too! However, base actions probably can't be changed, so there always would be `Attack` and `Sprint`. But you can change buttons for them and map mouse custom buttons to actions.  
+
 Currently, if you want to use mouse remapping, you must add mouse config to raw config. You should add `OverrideControllerMap__00000000-0000-0000-0000-000000000000__1000000` to `_overrideControllerMapKeyList` and config from below to `_overrideControllerMapValueList`.  
+
 After that, you can configure mouse bindings from the GUI.
 <details>
 <summary>Example mouse config</summary>
