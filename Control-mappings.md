@@ -593,7 +593,8 @@ Notification Details | 76
 Environment Info | 77
 Tutorial | 81
 Abandon Challenge | 84
-Party Setup | 99
+Abandon Challenge (Gamepad) | 85
+Party Setup | 131
 Friends | 132
 Photo: Hide UI | 86
 Item Info | 19
@@ -603,6 +604,10 @@ Menu Select | 40
 Auxiliary Action | 41
 Secondary Action | 63
 Menu / Back | 42
+Menu: Up | 47
+Menu: Right | 48
+Menu: Down | 49
+Menu: Left | 50
 Less | 51
 More | 52
 Lock Item / Mark Map | 67
@@ -617,9 +622,78 @@ Events | 82
 Battle Pass | 83
 Pot Tasks | 129
 Pot Edit | 130
+Music: Left Up | 94
+Music: Left Right | 95
+Music: Left Down | 96
+Music: Left Left | 97
+Music: Right Up | 98
+Music: Right Right | 99
+Music: Right Down | 100
+Music: Right Left | 101
+Music: Note 1-1 | 102
+Music: Note 1-2 | 103
+Music: Note 1-3 | 104
+Music: Note 1-4 | 105
+Music: Note 1-5 | 106
+Music: Note 1-6 | 107
+Music: Note 1-7 | 108
+Music: Note 2-1 | 109
+Music: Note 2-2 | 110
+Music: Note 2-3 | 111
+Music: Note 2-4 | 112
+Music: Note 2-5 | 113
+Music: Note 2-6 | 114
+Music: Note 2-7 | 115
+Music: Note 3-1 | 116
+Music: Note 3-2 | 117
+Music: Note 3-3 | 118
+Music: Note 3-4 | 119
+Music: Note 3-5 | 120
+Music: Note 3-6 | 121
+Music: Note 3-7 | 122
 Char 1 | 7
 Char 2 | 8
 Chat 3 | 9
 Char 4 | 66
 Char 5 | 78
-> Elemental Burst on switch is a combination of **Show cursor** and **Char X**. There is no direct mapping for it.
+> Elemental Burst on switch is a combination of **Show cursor** and **Char X**. There is no direct mapping for it.  
+  
+Actions, that have known mappings, but still not known in-game
+Action | ID
+-------|----
+Quest transport | 18
+Move Forward: Show | 23
+Move Left: Show | 24
+Move Right: Show | 25
+Move Back: Show | 26
+Move | 29
+View | 32
+Debug Menu | 58
+Right Stick Up | 59
+Right Stick Right | 60
+Right Stick Down | 61
+Right Stick Left | 62
+Right Stick Vertical | 64
+Right Stick Horizontal | 68
+Left Stick Horizontal | 69
+Left Stick Vertical | 70
+Menu Right | 71
+Menu Down | 72
+Adventurer Handbook? | 79
+Extra Up | 89
+Extra Down | 90
+Extra Left | 91
+Extra Right | 92
+F1 | 124
+F2 | 125
+F3 | 126
+Return | 127
+Left Stick Move | 128
+Pot Object: Up | 133
+Pot Object: Down | 134
+Pot Object: Left | 135
+Pot Object: Right | 136
+Right Stick Move | 137
+LMB | 138
+RMB | 139
+Pot: Create Custom Suite | 141
