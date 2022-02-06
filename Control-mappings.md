@@ -86,7 +86,7 @@ Mouse | 00000000-0000-0000-0000-000000000000 | 1000xxx | MouseMap
 Yes, mouse can be remapped too! However, base actions probably can't be changed, so there always would be `Attack` and `Sprint`. But you can change buttons for them and map mouse custom buttons to actions.  
 
 If you want to use mouse, first enable [dev mode](GUI-Usage#Add-new-keybind). Then, use Controls - Add mouse controller to add the mouse, and restart the configurator.  
-![Add mouse button](https://github.com/Myp3a/GenshinConfigurator/blob/master/wiki_img/Add_Mouse.png)
+![Add mouse button](https://github.com/Myp3a/GenshinConfigurator/blob/master/wiki_img/Add_Mouse.png)  
 *"Add mouse" button* 
 
 After that, you can configure mouse bindings from the GUI.
