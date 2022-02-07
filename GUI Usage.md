@@ -58,12 +58,14 @@
 
 # Change volume
  Select "Volume" tab. Move sliders as you want, then press "Apply".  
+
  ![Volume controls](https://github.com/Myp3a/GenshinConfigurator/blob/master/wiki_img/Change_Volume.png)  
  *Volume controls*  
 
 # Change language
  Select "Language" tab, and select preferred languages. Press "Apply".  
  > Please note that the language must be installed first. Otherwise, there would be no character voiceover.  
+ 
  ![Language controls](https://github.com/Myp3a/GenshinConfigurator/blob/master/wiki_img/Change_Language.png)  
  *Language controls* 
 
