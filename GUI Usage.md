@@ -2,6 +2,7 @@
 - [Change graphics settings](#Change-graphics-related-settings)
 - [Change controls](#Change-controls)
 - [Add new keybind](#Add-new-keybind)
+- [Change volume](#Change-volume)
 - [Read log](#Read-game-log)
 - [Edit raw config](#Edit-raw-config)
 # Change graphics-related settings
@@ -54,6 +55,17 @@
 
  ## Remove action
    Press "X" button near a control. It would remove config definition for it.  
+
+# Change volume
+ Select "Volume" tab. Move sliders as you want, then press "Apply".  
+ ![Volume controls](https://github.com/Myp3a/GenshinConfigurator/blob/master/wiki_img/Change_Volume.png)  
+ *Volume controls*  
+
+# Change language
+ Select "Language" tab, and select preferred languages. Press "Apply".  
+ > Please note that the language must be installed first. Otherwise, there would be no character voiceover.  
+ ![Language controls](https://github.com/Myp3a/GenshinConfigurator/blob/master/wiki_img/Change_Language.png)  
+ *Language controls* 
 
 # Read game log
  Exit the game. Log file currently can not be read while it's used.  
