@@ -25,7 +25,7 @@ Config files are JSON encoded as HEX and stored in registry values.
         "currWindowResolutionIndex": 0
     },
     "inputData": {
-        "scriptVersion": "OSRELWin2.4.0",
+        "scriptVersion": "OSRELWin2.5.0",
         "mouseSensitivity": 10.0,
         "joypadSenseIndex": 2,
         "joypadFocusSenseIndex": 0,
@@ -53,7 +53,7 @@ Config files are JSON encoded as HEX and stored in registry values.
     "graphicsData": {
         "currentVolatielGrade": -1,
         "customVolatileGrades": [...],
-        "volatileVersion": "OSRELWin2.4.0"
+        "volatileVersion": "OSRELWin2.5.0"
     },
     "globalPerfData": "",
     "miniMapConfig": 1,
@@ -70,6 +70,8 @@ Config files are JSON encoded as HEX and stored in registry values.
     "volumeMusic": 8,
     "volumeVoice": 10,
     "audioAPI": -1,
+    "audioDynamicRange": 0,
+    "audioOutput": 0,
     "_audioSuccessInit": true,
     "enableAudioChangeAndroidMinimumBufferCapacity": true,
     "audioAndroidMiniumBufferCapacity": 2048,
@@ -130,6 +132,8 @@ volumeSFX | int | 0-10 | SFX volume slider
 volumeMusic | int | 0-10 | Music volume slider
 volumeVoice | int | 0-10 | Voice volume slider
 audioAPI | int | -1 | ?
+audioDynamicRange | int | 0 | Audio dynamic range. 0 - full, 1 - limited
+audioOutput | int | 0 | Audio output format. 0 - stereo, 1 - 5.1?
 _audioSuccessInit | bool | true | ?
 enableAudioChangeAndroidMinimumBufferCapacity | bool | true | ?
 audioAndroidMinimumBufferCapacity | int | 2048 | ?
@@ -156,7 +160,7 @@ mtrTraceCDEachReason | int | 600 | ?
 
 ```
 "inputData": {
-        "scriptVersion": "OSRELWin2.4.0",
+        "scriptVersion": "OSRELWin2.5.0",
         "mouseSensitivity": 10.0,
         "joypadSenseIndex": 2,
         "joypadFocusSenseIndex": 0,
@@ -269,7 +273,7 @@ wwiseVibration | bool | true | ?
                 "value": 1
             }
         ],
-        "volatileVersion": "OSRELWin2.4.0"
+        "volatileVersion": "OSRELWin2.5.0"
     }
 ```
 </details>

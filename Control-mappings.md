@@ -838,3 +838,11 @@ Right Stick Move | 137
 LMB | 138
 RMB | 139
 Pot: Create Custom Suite | 141
+E Key | 142
+Q Key | 143
+Left Shift Key | 144
+Space Key | 145
+W Key | 146
+S Key | 147
+D Key | 148
+A Key | 149
