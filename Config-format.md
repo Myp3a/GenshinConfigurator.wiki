@@ -211,7 +211,7 @@ lastTouchDefaultScale | float | 0-1 | Touchscreen - camera FOV?
 lastTouch**Fcous**Scale | float | 0-1 | Touchscreen - aimed FOV?
 switchWalkRunByBtn | bool | false | ?
 skiffCameraAutoFix | bool | true | Waverider camera view fix?
-skiffCameraAutoFixInCombat | false | Waverider camera view fix in combat?
+skiffCameraAutoFixInCombat | bool | false | Waverider camera view fix in combat?
 cameraDistanceRatio | float | 0-1 | ?
 wwiseVibration | bool | true | ?
 
@@ -282,7 +282,7 @@ Graphics settings consists of two main values. First one is preset - if it's set
 
 Name  | Type | Value | Description
 ------|------|-------|------------
-current**Volatiel**Grade | -1-4? | Graphics preset, where -1 is "Custom"
+current**Volatiel**Grade | int | -1-4? | Graphics preset, where -1 is "Custom"
 customVolatileGrades | Dictionary | ... | Custom graphics settings
 customVolatileGrades.key | int | 1-17 | Setting ID
 customVolatileGrades.value | int | 1-? | Setting value
