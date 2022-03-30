@@ -143,6 +143,7 @@ firstHDRSetting | bool | true | ?
 maxLuminosity | float | 0.0 | ?
 uiPaperWhite | float | 0.0 | ?
 scenePaperWhite | float | 0.0 | ?
+gammaValue | float | 2.2 | Gamma setting in-game
 _overrideControllerMapKeyList | list | Controller override IDs | List with the controllers that has overridden keys
 _overrideControllerMapValueList | list<ControllerMap> | List of controller maps | Keybindings overrides for previous option
 lastSeenPreDownloadTime | int | 0 | ?
@@ -153,6 +154,8 @@ mtrTraceCount | int | 5 | ?
 mtrAbortTimeOutCount | int | 3 | ?
 mtrAutoTraceInterval | int | 3600 | ?
 mtrTraceCDEachReason | int | 600 | ?
+_customDataKeyList | List<string>? | [] | ?
+_customDataValueList | List<string>? | [] | ?
 
 ## Input Data format
 <details>
