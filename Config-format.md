@@ -143,7 +143,7 @@ firstHDRSetting | bool | true | ?
 maxLuminosity | float | 0.0 | ?
 uiPaperWhite | float | 0.0 | ?
 scenePaperWhite | float | 0.0 | ?
-gammaValue | float | 2.2 | Gamma setting in-game
+gammaValue | float | 3.0-1.4 | Gamma setting in-game
 _overrideControllerMapKeyList | list | Controller override IDs | List with the controllers that has overridden keys
 _overrideControllerMapValueList | list<ControllerMap> | List of controller maps | Keybindings overrides for previous option
 lastSeenPreDownloadTime | int | 0 | ?
