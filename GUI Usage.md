@@ -13,10 +13,10 @@
  You can enter any resoluton that you wish. It seems like the game have no restrictions for it.  
  After you got desired settings, press "Apply" button.
 
- ![Custom preset](https://github.com/Myp3a/GenshinConfigurator/blob/master/wiki_img/Custom_Graphics.png)  
+ ![Custom preset](https://github.com/Myp3a/GenshinConfigurator/blob/master/img/wiki/Custom_Graphics.png)  
  *Custom preset*  
 
- ![Predefined preset](https://github.com/Myp3a/GenshinConfigurator/blob/master/wiki_img/Preset_Graphics.png)  
+ ![Predefined preset](https://github.com/Myp3a/GenshinConfigurator/blob/master/img/wiki/Preset_Graphics.png)  
   *Predefined preset*  
 
 # Change controls
@@ -27,7 +27,7 @@
   Press "Apply" after you have made all edits.  
   > Not all keys could be mapped, some limitations exist  
 
-  ![Keyboard bind change](https://github.com/Myp3a/GenshinConfigurator/blob/master/wiki_img/Keyboard_Edit.png)  
+  ![Keyboard bind change](https://github.com/Myp3a/GenshinConfigurator/blob/master/img/wiki/Keyboard_Edit.png)  
   *Keyboard bind change*  
 
  ## Gamepad
@@ -35,7 +35,7 @@
   Press "Apply" after you have made all edits.  
   > Currently, there is no way to use keyboard simultaneously with gamepad  
 
-  ![Gamepad bind change](https://github.com/Myp3a/GenshinConfigurator/blob/master/wiki_img/Gamepad_Edit.png)  
+  ![Gamepad bind change](https://github.com/Myp3a/GenshinConfigurator/blob/master/img/wiki/Gamepad_Edit.png)  
   *Gamepad bind change*  
 
 # Add new keybind
@@ -43,7 +43,7 @@
  
  First, enable the "Dev mode". It allows you to create and delete keybinds.  
 
- ![Dev mode toggle](https://github.com/Myp3a/GenshinConfigurator/blob/master/wiki_img/Dev_Mode.png)  
+ ![Dev mode toggle](https://github.com/Myp3a/GenshinConfigurator/blob/master/img/wiki/Dev_Mode.png)  
  *Dev mode toggle*  
 
  Press "Apply" after you have made all edits.  
@@ -60,14 +60,14 @@
 # Change volume
  Select "Volume" tab. Move sliders as you want, then press "Apply".  
 
- ![Volume controls](https://github.com/Myp3a/GenshinConfigurator/blob/master/wiki_img/Change_Volume.png)  
+ ![Volume controls](https://github.com/Myp3a/GenshinConfigurator/blob/master/img/wiki/Change_Volume.png)  
  *Volume controls*  
 
 # Change language
  Select "Language" tab, and select preferred languages. Press "Apply".  
  > Please note that the language must be installed first. Otherwise, there would be no character voiceover.  
 
- ![Language controls](https://github.com/Myp3a/GenshinConfigurator/blob/master/wiki_img/Change_Language.png)  
+ ![Language controls](https://github.com/Myp3a/GenshinConfigurator/blob/master/img/wiki/Change_Language.png)  
  *Language controls* 
 
 # Read game log
@@ -76,7 +76,7 @@
  You can't edit log file contents, but you can select and copy them.
  > Log file is stored at **AppData\LocalLow\miHoYo\Genshin Impact\output_log.txt**. It's probably safe to assume that it's always there.  
 
- ![Log file reader](https://github.com/Myp3a/GenshinConfigurator/blob/master/wiki_img/Log.png)  
+ ![Log file reader](https://github.com/Myp3a/GenshinConfigurator/blob/master/img/wiki/Log.png)  
  *Log file reader*  
 
 # Edit raw config
@@ -86,5 +86,5 @@
  After you have made all edits, press "Save". It would save config back to registry.  
  At any moment, you can stop editing the config. It wouldn't be saved until you press the button, so it's safe until saving.  
 
- ![Raw config editor](https://github.com/Myp3a/GenshinConfigurator/blob/master/wiki_img/Raw_Config.png)  
+ ![Raw config editor](https://github.com/Myp3a/GenshinConfigurator/blob/master/img/wiki/Raw_Config.png)  
  *Raw config editor*  
