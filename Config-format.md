@@ -10,7 +10,7 @@ Config files are JSON encoded as HEX and stored in registry values.
 <details>
 <summary><b>Example config</b></summary>
 
-```
+```JSON
 {
     "deviceUUID": "",
     "userLocalDataVersionId": "0.0.1",
@@ -117,7 +117,7 @@ uiSaveData | dictionary | ... | ?
 uiSaveData.currWindowResolutionIndex | int | 0 | ?
 inputData | dictionary | Input config | Values related to sensitivity and camera
 graphicsData | dictionary | Graphics config | Values related to graphics preset and settings
-globalPerfData | string | Empty | ?
+globalPerfData | dictionary | PerfData | ?
 miniMapConfig | int | 1 | ?
 enableCameraSlope | bool | true | Automatic view height?
 enableCameraCombatLock | bool | true | Smart combat camera?
@@ -146,6 +146,8 @@ scenePaperWhite | float | 0.0 | ?
 gammaValue | float | 3.0-1.4 | Gamma setting in-game
 _overrideControllerMapKeyList | list | Controller override IDs | List with the controllers that has overridden keys
 _overrideControllerMapValueList | list<ControllerMap> | List of controller maps | Keybindings overrides for previous option
+rewiredDisableKeyboard | bool | false | ?
+disableRewiredDelayInit | bool | false | ?
 lastSeenPreDownloadTime | int | 0 | ?
 mtrCached | bool | true | ?
 mtrIsOpen | bool | false | ?
@@ -161,7 +163,7 @@ _customDataValueList | List<string>? | [] | ?
 <details>
 <summary><b>Example config</b></summary>
 
-```
+```JSON
 "inputData": {
         "scriptVersion": "OSRELWin2.5.0",
         "mouseSensitivity": 10.0,
@@ -222,7 +224,7 @@ wwiseVibration | bool | true | ?
 <details>
 <summary><b>Example config</b></summary>
 
-```
+```JSON
 "graphicsData": {
         "currentVolatielGrade": -1,
         "customVolatileGrades": [
@@ -290,6 +292,48 @@ customVolatileGrades | Dictionary | ... | Custom graphics settings
 customVolatileGrades.key | int | 1-17 | Setting ID
 customVolatileGrades.value | int | 1-? | Setting value
 volatileVersion | string | OSRELWin{version} | Current config version
+
+## PerfData format
+<details>
+<summary><b>Example config</b></summary>
+
+```JSON
+{
+    "saveItems": [{
+        "entryType": 1,
+        "index": 1,
+        "itemVersion": "OSRELWin2.7.0"
+    }, {
+        "entryType": 7,
+        "index": 1,
+        "itemVersion": "OSRELWin2.7.0"
+    },
+    ...
+    {
+        "entryType": 17,
+        "index": 4,
+        "itemVersion": "OSRELWin2.7.0"
+    }],
+    "truePortedFromGraphicData": true,
+    "portedVersion": "OSRELWin2.7.0",
+    "portedFromGraphicData": false
+}
+```
+</details>
+
+It's currently unknown for what this one is used, but it's tied to the graphics settings.  
+`saveItems.entryType` - graphics setting ID, `saveItems.index` - it's value minus one.  
+
+Name  | Type | Value | Description
+------|------|-------|------------
+saveItems | List | PerfItem | ?
+saveItems.entryType | int | 1-17 | Graphics setting ID
+saveItems.index | int | 0-7? | Graphics setting value - 1
+saveItems.itemVersion | string | OSRELWin{version} | Graphics config version
+truePortedFromGraphicsData | bool | true | ?
+portedVersion | string | OSRELWin{version} | Graphics config version
+portedFromGraphicsData | bool | false | ?
+
 
 ### Graphics settings IDs
 
