@@ -353,7 +353,6 @@ Motion Blur | 11 | 1 | 4
 Bloom | 12 | 1 | 2
 Crowd Density | 13 | 1 | 2
 Subsurface Scattering | 15 | 1 | 3
-Teammate Effects | 16 | 3 | 1
+Teammate Effects | 16 | 1 | 3
 Anisotropic Filtering | 17 | 1 | 5
 > If Shadow Quality is set on low, then Volumetric Fog can't be enabled  
-> Teammate Effects values are reversed
