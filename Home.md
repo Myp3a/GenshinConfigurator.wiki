@@ -3,6 +3,7 @@ Welcome to the GenshinConfigurator wiki!
 ## Usage
  Here you can find information about how to use the app.
  - [GUI Usage](GUI-Usage)
+ - [Recovery mode](Recovery-mode)
  - [CLI Usage](CLI-Usage)
 
 ## Config information
