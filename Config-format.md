@@ -158,6 +158,7 @@ mtrAutoTraceInterval | int | 3600 | ?
 mtrTraceCDEachReason | int | 600 | ?
 _customDataKeyList | List<string>? | [] | ?
 _customDataValueList | List<string>? | [] | ?
+_serializedCodeSwitches | List<int> | [] | ?
 
 ## Input Data format
 <details>
@@ -321,7 +322,7 @@ volatileVersion | string | OSRELWin{version} | Current config version
 ```
 </details>
 
-It's currently unknown for what this one is used, but it's tied to the graphics settings.  
+This dictionary keeps track of graphics settings changes - on what version you specified your current value.  
 `saveItems.entryType` - graphics setting ID, `saveItems.index` - it's value minus one.  
 
 Name  | Type | Value | Description
@@ -339,13 +340,13 @@ portedFromGraphicsData | bool | false | ?
 
 Name  | ID | Min | Max
 ------|----|-----|-----
-Vertical Sync | 1 | 1 | 2
+FPS | 1 | 1 | 3
 Render Resolution | 2 | 1 | 8 
 Shadow Quality | 3 | 1 | 4
 Visual Effects | 4 | 1 | 4
 SFX Quality | 5 | 1 | 4
 Environment Detail | 6 | 1 | 5
-FPS | 7 | 1 | 2
+Vertical Sync | 7 | 1 | 2
 Antialiasing | 8 | 1 | 3
 Volumetric Fog | 9 | 1 | 2
 Reflections | 10 | 1 | 2
@@ -356,3 +357,4 @@ Subsurface Scattering | 15 | 1 | 3
 Teammate Effects | 16 | 1 | 3
 Anisotropic Filtering | 17 | 1 | 5
 > If Shadow Quality is set on low, then Volumetric Fog can't be enabled  
+> FPS options: 30 (1), 60 (2), 45 (3)
