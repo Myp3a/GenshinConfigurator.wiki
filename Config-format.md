@@ -145,20 +145,37 @@ uiPaperWhite | float | 0.0 | ?
 scenePaperWhite | float | 0.0 | ?
 gammaValue | float | 3.0-1.4 | Gamma setting in-game
 _overrideControllerMapKeyList | list | Controller override IDs | List with the controllers that has overridden keys
-_overrideControllerMapValueList | list<ControllerMap> | List of controller maps | Keybindings overrides for previous option
+_overrideControllerMapValueList | list\<ControllerMap> | List of controller maps | Keybindings overrides for previous option
 rewiredDisableKeyboard | bool | false | ?
+rewiredEnableKeyboard | bool | false | ?
 disableRewiredDelayInit | bool | false | ?
+disableRewiredInitProtection | bool | false | ?
 lastSeenPreDownloadTime | int | 0 | ?
-mtrCached | bool | true | ?
-mtrIsOpen | bool | false | ?
+forceDisableQuestResourceManagement | bool | false | ?
+needReportQuestResourceDeleteStatusFiles | bool | false | ?
+mtrCached | bool | true | Somehow related to `mtr`, a traceroute tool
+mtrIsOpen | bool | true | ?
 mtrMaxTTL | int | 32 | ?
+mtrTimeOut | int | 5000 | ?
 mtrTraceCount | int | 5 | ?
 mtrAbortTimeOutCount | int | 3 | ?
 mtrAutoTraceInterval | int | 3600 | ?
 mtrTraceCDEachReason | int | 600 | ?
-_customDataKeyList | List<string>? | [] | ?
-_customDataValueList | List<string>? | [] | ?
-_serializedCodeSwitches | List<int> | [] | ?
+mtrTimeInterval | int | 1000 | ?
+_customDataKeyList | List\<string>? | [] | ?
+_customDataValueList | List\<string>? | [] | ?
+_serializedCodeSwitches | List\<int> | [] | ?
+urlCheckCached | bool | false | Another tool like `mtr`?
+urlCheckIsOpen | bool | false | ?
+urlCheckAllIP | bool | false | ?
+urlCheckTimeOut | int | 5000 | ?
+urlCheck**Sueecss**TraceCount | int | 5 | ?
+urlCheckErrorTraceCount | int | 30 | ?
+urlCheckAbortTimeOutCount | int | 3 | ?
+urlCheckTimeInterval | int | 1000 | ?
+urlCheckCDEachReason | int | 600 | ?
+urlCheckBanReasons | List\<string>? | [] | ?
+mtrUseOldWinVersion | bool | true | ?
 
 ## Input Data format
 <details>
@@ -206,20 +223,33 @@ joypadInvertFocusCameraX | bool | false | Invert gamepad X axis (aimed)
 joypadInvertFocusCameraY | bool | false | Invert gamepad Y axis (aimed)
 mouseSenseIndex | int | 1-5 | Mouse sensitivity
 mouseFocusSenseIndex | int | 1-5 | Mouse aimed sensitivity
-touchpadSenseIndex | int | 1-5 | Touchscreen sensitivity?
-touchpadFocusSenseIndex | int | 1-5 | Touchscreen aimed sensitivity?
-enableTouchpadFocusAcceleration | bool | false | ?
+touchpadSenseIndex | int | 1-5 | Touchscreen sensitivity
+touchpadFocusSenseIndex | int | 1-5 | Touchscreen aimed sensitivity
+enableTouchpadFocusAcceleration | bool | false | Touchscreen dynamic acceleration
 lastJoypadDefaultScale | float | 0-1 | Gamepad - camera FOV?
 lastJoypadFocusScale | float | 0-1 | Gamepad - aimed FOV?
 lastPCDefaultScale | float | 0-1 | Mouse - camera FOV?
 lastPCFocusScale | float | 0-1 | Mouse - aimed FOV?
 lastTouchDefaultScale | float | 0-1 | Touchscreen - camera FOV?
 lastTouch**Fcous**Scale | float | 0-1 | Touchscreen - aimed FOV?
-switchWalkRunByBtn | bool | false | ?
-skiffCameraAutoFix | bool | true | Waverider camera view fix?
-skiffCameraAutoFixInCombat | bool | false | Waverider camera view fix in combat?
+switchWalkRunByBtn | bool | false | Toggle walking by button / by axis value
+skiffCameraAutoFix | bool | true | Waverider camera view fix
+skiffCameraAutoFixInCombat | bool | false | Waverider camera view fix in combat
 cameraDistanceRatio | float | 0-1 | ?
 wwiseVibration | bool | true | ?
+isYInited | bool | true | ?
+joypadSenseIndexY | int | 1-5 | Same sensitivities, but for Y axis?
+joypadFocusSenseIndexY | int | 1-5 | ?
+mouseSenseIndexY | int | 1-5 | ?
+mouseFocusSenseIndexY | int | 1-5 | ?
+touchpadSenseIndexY | int | 1-5 | ?
+touchpadFocusSenseIndexY | int | 1-5 | ?
+lastJoypadDefaultScaleY | float | 0-1 | ?
+lastJoypadFocusScaleY | float | 0-1 | ?
+lastPCDefaultScaleY | float | 0-1 | ?
+lastPCFocusScaleY | float | 0-1 | ?
+lastTouchDefaultScaleY | float | 0-1 | ?
+lastTouch**Fcous**ScaleY | float | 0-1 | ?
 
 ## Graphics Data format
 <details>
