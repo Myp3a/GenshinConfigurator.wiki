@@ -137,6 +137,9 @@ audioOutput | int | 0 | Audio output format. 0 - stereo, 1 - 5.1?
 _audioSuccessInit | bool | true | ?
 enableAudioChangeAndroidMinimumBufferCapacity | bool | true | ?
 audioAndroidMinimumBufferCapacity | int | 2048 | ?
+vibrationLevel | int | 0-2 | New vibration feature. 0 - Full, 1 - Partial, 2 - Off
+vibrationIntensity | int | 1-5 | Vibration intensity
+usingNewVibrationSetting | bool | true | ?
 motionBlur | bool | true | ?
 gyroAiming | bool | false | Bow aiming with gyroscope - useless for PC
 firstHDRSetting | bool | true | ?
@@ -148,9 +151,11 @@ _overrideControllerMapKeyList | list | Controller override IDs | List with the c
 _overrideControllerMapValueList | list\<ControllerMap> | List of controller maps | Keybindings overrides for previous option
 rewiredDisableKeyboard | bool | false | ?
 rewiredEnableKeyboard | bool | false | ?
+rewiredEnableEDS | bool | false | ?
 disableRewiredDelayInit | bool | false | ?
 disableRewiredInitProtection | bool | false | ?
 lastSeenPreDownloadTime | int | 0 | ?
+enableEffectAssembleInEditor | bool | true | ?
 forceDisableQuestResourceManagement | bool | false | ?
 needReportQuestResourceDeleteStatusFiles | bool | false | ?
 mtrCached | bool | true | Somehow related to `mtr`, a traceroute tool
