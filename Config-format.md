@@ -167,6 +167,8 @@ mtrAbortTimeOutCount | int | 3 | ?
 mtrAutoTraceInterval | int | 3600 | ?
 mtrTraceCDEachReason | int | 600 | ?
 mtrTimeInterval | int | 1000 | ?
+mtrBanReasons | List\<string>? | [] | ?
+gcgInLevelDefaultShowUIDetail | bool | true | ?
 _customDataKeyList | List\<string>? | [] | ?
 _customDataValueList | List\<string>? | [] | ?
 _serializedCodeSwitches | List\<int> | [] | ?
