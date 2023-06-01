@@ -117,11 +117,11 @@ uiSaveData | dictionary | ... | ?
 uiSaveData.currWindowResolutionIndex | int | 0 | ?
 inputData | dictionary | Input config | Values related to sensitivity and camera
 graphicsData | dictionary | Graphics config | Values related to graphics preset and settings
-globalPerfData | dictionary | PerfData | ?
+globalPerfData | dictionary | PerfData | Last time when you changed a graphics setting
 miniMapConfig | int | 1 | ?
 enableCameraSlope | bool | true | Automatic view height?
 enableCameraCombatLock | bool | true | Smart combat camera?
-completionPkg | bool | false | ?
+completionPkg | bool | false | ? (true for mobile)
 completionPlayGoPkg | bool | false | ?
 onlyPlayWithPSPlayer | bool | false | Might be related to older PlayStation multiplayer lock
 needPlayGoFullPkgPatch | bool | false | ?
@@ -151,10 +151,10 @@ _overrideControllerMapKeyList | list | Controller override IDs | List with the c
 _overrideControllerMapValueList | list\<ControllerMap> | List of controller maps | Keybindings overrides for previous option
 rewiredDisableKeyboard | bool | false | ?
 rewiredEnableKeyboard | bool | false | ?
-rewiredEnableEDS | bool | false | ?
+rewiredEnableEDS | bool | true | ?
 disableRewiredDelayInit | bool | false | ?
 disableRewiredInitProtection | bool | false | ?
-lastSeenPreDownloadTime | int | 0 | ?
+lastSeenPreDownloadTime | int | 0 | ? (>0 for mobile?)
 enableEffectAssembleInEditor | bool | true | ?
 forceDisableQuestResourceManagement | bool | false | ?
 needReportQuestResourceDeleteStatusFiles | bool | false | ?
@@ -183,6 +183,7 @@ urlCheckTimeInterval | int | 1000 | ?
 urlCheckCDEachReason | int | 600 | ?
 urlCheckBanReasons | List\<string>? | [] | ?
 mtrUseOldWinVersion | bool | true | ?
+greyTestUniqueDeviceId | string | Empty | ?
 
 ## Input Data format
 <details>
@@ -395,3 +396,4 @@ Teammate Effects | 16 | 1 | 3
 Anisotropic Filtering | 17 | 1 | 5
 > If Shadow Quality is set on low, then Volumetric Fog can't be enabled  
 > FPS options: 30 (1), 60 (2), 45 (3)
+> On mobile, some options are set to 0, and hidden from the settings
