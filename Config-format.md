@@ -107,7 +107,7 @@ Name  | Type | Value | Description
 deviceUUID | string | Empty | Probably device ID, currently not used
 userLocalDataVersionId | string | "0.0.1" | Might be the version of the config
 deviceLanguageType | int | 1-13 | Game text language ID
-deviceVoiceLanguageType | int | 1-4 | Game voice language ID
+deviceVoiceLanguageType | int | 0-3 | Game voice language ID
 selectedServerName | string | Server name | Last selected server name
 localLevelIndex | int | 0 | ?
 deviceID | string | Empty | ?
@@ -117,7 +117,7 @@ uiSaveData | dictionary | ... | ?
 uiSaveData.currWindowResolutionIndex | int | 0 | ?
 inputData | dictionary | Input config | Values related to sensitivity and camera
 graphicsData | dictionary | Graphics config | Values related to graphics preset and settings
-globalPerfData | dictionary | PerfData | Last time when you changed a graphics setting
+globalPerfData | dictionary | PerfData | Last time when you changed a graphics setting (Values must be identical to `graphicsData`, otherwise ones from here are used)
 miniMapConfig | int | 1 | ?
 enableCameraSlope | bool | true | Automatic view height?
 enableCameraCombatLock | bool | true | Smart combat camera?
