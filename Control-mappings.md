@@ -371,6 +371,38 @@ Guide | 22
 </details>
 
 <details>
+<summary>DualShock/DualSense Gamepad Element Identifiers</summary>
+
+Button | Element Identifier
+-------|-------------------
+Left Stick X | 0
+Left Stick Y | 1
+Right Stick X | 2
+Right Stick Y | 3
+Left Trigger | 4
+Right Trigger | 5
+Cross | 6
+Circle | 7
+Square | 8
+Triangle | 9
+Left Shoulder | 10
+Right Shoulder | 11
+Share | 12
+Options | 13
+PS Button | 14
+Touchpad Button | 15
+Left Stick Button | 16
+Right Stick Button | 17
+D-Pad Up | 18
+D-Pad Right | 19
+D-Pad Down | 20
+D-Pad Left | 21
+Left Stick | 22
+Right Stick | 23
+Mute | 24
+</details>
+
+<details>
 <summary>Mouse Element Identifiers</summary>
 
 Button | Element Identifier
@@ -797,7 +829,7 @@ Char 2 | 8
 Chat 3 | 9
 Char 4 | 66
 Char 5 | 78
-> Elemental Burst on switch is a combination of **Show cursor** and **Char X**. There is no direct mapping for it.  
+> Elemental Burst on keyboard is a combination of **Show cursor** and **Char X**. There is no direct mapping for it.  
   
 Actions, that have known mappings, but still not known in-game
 Action | ID

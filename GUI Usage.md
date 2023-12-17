@@ -20,7 +20,7 @@
   *Predefined preset*  
 
 # Change controls
- Select "Controls" tab and select input device, that you want to change settings for.  
+ Select "Controls" tab and select input device that you want to change settings for.  
  ## Keyboard
   Click key for action that you'd like to change.  
   Then press desired key on the keyboard.  
@@ -31,7 +31,7 @@
   *Keyboard bind change*  
 
  ## Gamepad
-  Select desired key for action from dropdown menu. Gamepads has limited number of buttons, so they are selected like this.  
+  Select desired key for action from dropdown menu.
   Press "Apply" after you have made all edits.  
   > Currently, there is no way to use keyboard simultaneously with gamepad  
 
@@ -55,7 +55,7 @@
   New action would be added at the bottom of the list without bound key. After that, you should [bind a key](#Change-controls) for it.
 
  ## Remove action
-   Press "X" button near a control. It would remove config definition for it.  
+   Press "X" button near a control. This would remove config definition for it.  
 
 # Change volume
  Select "Volume" tab. Move sliders as you want, then press "Apply".  
@@ -65,7 +65,7 @@
 
 # Change language
  Select "Language" tab, and select preferred languages. Press "Apply".  
- > Please note that the language must be installed first. Otherwise, there would be no character voiceover.  
+ > Please note that the voicing language must be installed first. Otherwise, there would be no character voiceover.  
 
  ![Language controls](https://github.com/Myp3a/GenshinConfigurator/blob/master/img/wiki/Change_Language.png)  
  *Language controls* 
