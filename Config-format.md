@@ -194,8 +194,8 @@ urlCheckTimeInterval | int | 1000 | ?
 urlCheckCDEachReason | int | 600 | ?
 urlCheckBanReasons | List\<string>? | [] | ?
 mtrUseOldWinVersion | bool | true | ?
-muteAudioOnAppMinimized | bool | false | Mute game when not in focus
 greyTestUniqueDeviceId | string | Empty | ?
+muteAudioOnAppMinimized | bool | false | Mute game when not in focus
 
 ## Input Data format
 <details>
