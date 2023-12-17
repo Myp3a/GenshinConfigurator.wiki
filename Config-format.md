@@ -141,12 +141,19 @@ vibrationLevel | int | 0-2 | New vibration feature. 0 - Full, 1 - Partial, 2 - O
 vibrationIntensity | int | 1-5 | Vibration intensity
 usingNewVibrationSetting | bool | true | ?
 motionBlur | bool | true | ?
-gyroAiming | bool | false | Bow aiming with gyroscope - useless for PC
+gyroAiming | bool | false | Bow aiming with gyroscope
+gyroHorMoveSpeedIndex | int | 1-5 | Horizontal gyroscope sensitivity
+gyroVerMoveSpeedIndex | int | 1-5 | Vertical gyroscope sensitivity
+gyroHorReverse | bool | false | Horizontal gyroscope axis invert
+gyroVerReverse | bool | false | Vertical gyroscope axis invert
+gyroRotateType | int | 0-2 | Axis used for horizontal aiming
+gyroExcludeRightStickVerInput | bool | false | Exclude right stick adjustments when aiming
 firstHDRSetting | bool | true | ?
 maxLuminosity | float | 0.0 | ?
 uiPaperWhite | float | 0.0 | ?
 scenePaperWhite | float | 0.0 | ?
 gammaValue | float | 3.0-1.4 | Gamma setting in-game
+enableHDR | bool | false | HDR?
 _overrideControllerMapKeyList | list | Controller override IDs | List with the controllers that has overridden keys
 _overrideControllerMapValueList | list\<ControllerMap> | List of controller maps | Keybindings overrides for previous option
 rewiredDisableKeyboard | bool | false | ?
@@ -154,10 +161,14 @@ rewiredEnableKeyboard | bool | false | ?
 rewiredEnableEDS | bool | false | ?
 disableRewiredDelayInit | bool | false | ?
 disableRewiredInitProtection | bool | false | ?
+conflictKeyBindingElementId | List\<string>? | [] | ?
+conflictKeyBindingActionId | List\<string>? | [] | ?
 lastSeenPreDownloadTime | int | 0 | ?
+lastSeenSettingResourceTabScriptVersion | string | Empty | ?
 enableEffectAssembleInEditor | bool | true | ?
 forceDisableQuestResourceManagement | bool | false | ?
 needReportQuestResourceDeleteStatusFiles | bool | false | ?
+disableTeamPageBackgroundSwitch | bool | false | Disable region-based background when switching team characters
 mtrCached | bool | true | Somehow related to `mtr`, a traceroute tool
 mtrIsOpen | bool | true | ?
 mtrMaxTTL | int | 32 | ?
@@ -183,6 +194,7 @@ urlCheckTimeInterval | int | 1000 | ?
 urlCheckCDEachReason | int | 600 | ?
 urlCheckBanReasons | List\<string>? | [] | ?
 mtrUseOldWinVersion | bool | true | ?
+muteAudioOnAppMinimized | bool | false | Mute game when not in focus
 
 ## Input Data format
 <details>
@@ -242,7 +254,7 @@ lastTouch**Fcous**Scale | float | 0-1 | Touchscreen - aimed FOV?
 switchWalkRunByBtn | bool | false | Toggle walking by button / by axis value
 skiffCameraAutoFix | bool | true | Waverider camera view fix
 skiffCameraAutoFixInCombat | bool | false | Waverider camera view fix in combat
-cameraDistanceRatio | float | 0-1 | ?
+cameraDistanceRatio | float | 0-1 | Default camera distance, between 4.5 (0) and 6.0 (1)
 wwiseVibration | bool | true | ?
 isYInited | bool | true | ?
 joypadSenseIndexY | int | 1-5 | Same sensitivities, but for Y axis?
