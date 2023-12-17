@@ -235,16 +235,16 @@ Name  | Type | Value | Description
 ------|------|-------|------------
 scriptVersion | string | OSRELWin{version} | Current config version
 mouseSensitivity | float | 10.0 | ?
-joypadSenseIndex | int | 1-5 | Gamepad sensitivity
-joypadFocusSenseIndex | int | 1-5 | Gamepad aimed sensitivity
+joypadSenseIndex | int | 0-4 | Gamepad sensitivity
+joypadFocusSenseIndex | int | 0-4 | Gamepad aimed sensitivity
 joypadInvertCameraX | bool | false | Invert gamepad X axis
 joypadInvertCameraY | bool | false | Invert gamepad Y axis
 joypadInvertFocusCameraX | bool | false | Invert gamepad X axis (aimed)
 joypadInvertFocusCameraY | bool | false | Invert gamepad Y axis (aimed)
-mouseSenseIndex | int | 1-5 | Mouse sensitivity
-mouseFocusSenseIndex | int | 1-5 | Mouse aimed sensitivity
-touchpadSenseIndex | int | 1-5 | Touchscreen sensitivity
-touchpadFocusSenseIndex | int | 1-5 | Touchscreen aimed sensitivity
+mouseSenseIndex | int | 0-4 | Mouse sensitivity
+mouseFocusSenseIndex | int | 0-4 | Mouse aimed sensitivity
+touchpadSenseIndex | int | 0-4 | Touchscreen sensitivity
+touchpadFocusSenseIndex | int | 0-4 | Touchscreen aimed sensitivity
 enableTouchpadFocusAcceleration | bool | false | Touchscreen dynamic acceleration
 lastJoypadDefaultScale | float | 0-1 | Gamepad - camera FOV?
 lastJoypadFocusScale | float | 0-1 | Gamepad - aimed FOV?
@@ -258,12 +258,12 @@ skiffCameraAutoFixInCombat | bool | false | Waverider camera view fix in combat
 cameraDistanceRatio | float | 0-1 | Default camera distance, between 4.5 (0) and 6.0 (1)
 wwiseVibration | bool | true | ?
 isYInited | bool | true | ?
-joypadSenseIndexY | int | 1-5 | Same sensitivities, but for Y axis?
-joypadFocusSenseIndexY | int | 1-5 | ?
-mouseSenseIndexY | int | 1-5 | ?
-mouseFocusSenseIndexY | int | 1-5 | ?
-touchpadSenseIndexY | int | 1-5 | ?
-touchpadFocusSenseIndexY | int | 1-5 | ?
+joypadSenseIndexY | int | 0-4 | Same sensitivities, but for Y axis?
+joypadFocusSenseIndexY | int | 0-4 | ?
+mouseSenseIndexY | int | 0-4 | ?
+mouseFocusSenseIndexY | int | 0-4 | ?
+touchpadSenseIndexY | int | 0-4 | ?
+touchpadFocusSenseIndexY | int | 0-4 | ?
 lastJoypadDefaultScaleY | float | 0-1 | ?
 lastJoypadFocusScaleY | float | 0-1 | ?
 lastPCDefaultScaleY | float | 0-1 | ?
