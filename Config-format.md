@@ -169,6 +169,7 @@ enableEffectAssembleInEditor | bool | true | ?
 forceDisableQuestResourceManagement | bool | false | ?
 needReportQuestResourceDeleteStatusFiles | bool | false | ?
 disableTeamPageBackgroundSwitch | bool | false | Disable region-based background when switching team characters
+disableHttpDns | bool | false | ?
 mtrCached | bool | true | Somehow related to `mtr`, a traceroute tool
 mtrIsOpen | bool | true | ?
 mtrMaxTTL | int | 32 | ?
@@ -406,6 +407,7 @@ Crowd Density | 13 | 1 | 2
 Subsurface Scattering | 15 | 1 | 3
 Teammate Effects | 16 | 1 | 3
 Anisotropic Filtering | 17 | 1 | 5
+Dynamic Character Resolution | 21 | 1 | 2
 > If Shadow Quality is set on low, then Volumetric Fog can't be enabled  
 > FPS options: 30 (1), 60 (2), 45 (3)
 > On mobile, some options are set to 0, and hidden from the settings
